@@ -6,10 +6,6 @@ import { DashboardPage } from "./pages/DashboardPage";
 import { AddProductModal } from "./components/AddProductModal";
 import { globalNavItems } from "./data/globalData";
 
-
-
-
-
 function App() {
   const [activePage, setActivePage] = useState<PageId>('products')
   const [isAddProductOpen, setIsAddProductOpen] = useState(false)
